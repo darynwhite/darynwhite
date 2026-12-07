@@ -19,12 +19,12 @@ jobs:
         token: ${{ secrets.ACCESS_TOKEN }}
         includeForks: true
         includeOrgRepos: true
-    - name: lastfm chart
-      uses: darynwhite/lastfm-chart@0.1
-      with:
-          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
-          LASTFM_USER: ${{ secrets.LASTFM_USER }}
-          IMAGE_COUNT: 24
+    #- name: lastfm chart
+      #uses: darynwhite/lastfm-chart@0.1
+     # with:
+        #  LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+         # LASTFM_USER: ${{ secrets.LASTFM_USER }}
+         # IMAGE_COUNT: 24
     - name: Update README.md
       run: |
         if [[ "$(git status --porcelain)" != "" ]]; then
