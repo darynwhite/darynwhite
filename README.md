@@ -5,7 +5,7 @@
   <table>
     <tr>
       <td align="right">Pushed commits</td>
-      <td><strong>1827</strong></td>
+      <td><strong>1831</strong></td>
     </tr>
     <tr>
       <td align="right">Opened issues</td>
@@ -17,7 +17,7 @@
     </tr>
     <tr>
       <td align="right">Reviewed pull requests</td>
-      <td><strong>132</strong></td>
+      <td><strong>133</strong></td>
     </tr>
     <tr>
       <td align="right">Contributed to repositories</td>
@@ -34,4 +34,4 @@
 -->
 
 <!-- lastfm -->
-<p align="center"></p>
+
